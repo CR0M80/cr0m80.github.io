@@ -9,6 +9,8 @@ image: /assets/img/posts/post5/1.jpeg
 
 ## 🏆 Overview
 
+<img src="/assets/img/posts/post5/3.png" alt="ST4F1T - GCDxGLORY CTF 2026" width="100%" height="auto">
+
 Proud to announce that my team **ST4F1T** secured 2nd place at GCDxGLORY CTF 2026, a 12-hour Capture The Flag competition held on November 21–22 2026, in Marrakech. A great experience built on teamwork, technical skills, problem-solving, and collaboration. Another achievement for the team, and more challenges ahead! 🏆🥈
 
 - Proud of what we accomplished together as **ST4F1T**.
@@ -18,5 +20,4 @@ This result is another milestone in our journey, motivating us to keep learning,
 **One team, one mission. ST4F1T.**
 
 ---
-<img src="/assets/img/posts/post5/3.png" alt="ST4F1T - GCDxGLORY CTF 2026" width="100%" height="auto">
 <img src="/assets/img/posts/post5/2.jpeg" alt="ST4F1T - GCDxGLORY CTF 2026" width="100%" height="auto">
