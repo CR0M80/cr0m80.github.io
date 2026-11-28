@@ -40,16 +40,6 @@ I am also a CTF autor, designing forensic challenges to help others learn throug
 {: .prompt-warning}
 ---
 
-## 🛠️ Builder & Projects
-
-I enjoy building tools and systems to explore and solve security problems.
-
-My work includes:
-- Developing security tools with Python  
-- Creating practical solutions for real-world use cases  
-
----
-
 ## Contact
 - *Email : saadamar212@gmail.com*  
 - *[GitHub](https://github.com/CR0M80)*  
