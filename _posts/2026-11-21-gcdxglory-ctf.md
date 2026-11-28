@@ -18,5 +18,5 @@ This result is another milestone in our journey, motivating us to keep learning,
 **One team, one mission. ST4F1T.**
 
 ---
-<img src="/assets/img/posts/post5/3.png" alt="ST4F1T - GCDxGLORY CTF 2026" width="60%" height="auto">
-<img src="/assets/img/posts/post5/2.jpeg" alt="ST4F1T - GCDxGLORY CTF 2026" width="60%" height="auto">
+<img src="/assets/img/posts/post5/3.png" alt="ST4F1T - GCDxGLORY CTF 2026" width="90%" height="auto">
+<img src="/assets/img/posts/post5/2.jpeg" alt="ST4F1T - GCDxGLORY CTF 2026" width="80%" height="auto">
