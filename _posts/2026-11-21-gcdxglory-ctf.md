@@ -7,7 +7,7 @@ description: ST4F1T secured 2nd place in the 12-hour GCDxGLORY CTF competition.
 image: /assets/img/posts/gcdxglory/1.jpg
 ---
 
-## 🏆 Competition Overview
+## 🏆 Overview
 
 Proud to announce that my team **ST4F1T** secured 2nd place at GCDxGLORY CTF 2026, a 12-hour Capture The Flag competition held on November 21–22 2026, in Marrakech. A great experience built on teamwork, technical skills, problem-solving, and collaboration. Another achievement for the team, and more challenges ahead! 🏆🥈
 
