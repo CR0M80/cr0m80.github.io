@@ -4,7 +4,7 @@ date: 2026-11-28 10:12:00 +0100
 categories: [CTF By CR0M80]
 tags: [CTF, Cybersecurity, ST4F1T, Competition]
 description: ST4F1T secured 2nd place in the 12-hour GCDxGLORY CTF competition.
-image: /assets/img/posts/gcdxglory/1.jpg
+image: /assets/img/posts/gcdxglory/1.jpeg
 ---
 
 ## 🏆 Overview
@@ -19,6 +19,5 @@ This result is another milestone in our journey, motivating us to keep learning,
 **One team, one mission. ST4F1T.**
 
 ---
-
-<img src="/assets/img/posts/gcdxglory/1.jpg" alt="ST4F1T - GCDxGLORY CTF 2026" width="45%" height="auto">
-<img src="/assets/img/posts/gcdxglory/2.jpg" alt="ST4F1T - GCDxGLORY CTF 2026" width="45%" height="auto">
+<img src="/assets/img/posts/gcdxglory/3.png" alt="ST4F1T - GCDxGLORY CTF 2026" width="60%" height="auto">
+<img src="/assets/img/posts/gcdxglory/2.jpeg" alt="ST4F1T - GCDxGLORY CTF 2026" width="60%" height="auto">
