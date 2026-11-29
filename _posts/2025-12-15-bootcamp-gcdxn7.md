@@ -27,7 +27,7 @@ Each session focused on helping students understand how to analyze digital evide
 
 ---
 
-<img src="/assets/img/posts/post1/img2.png" alt="GCDxN7 Bootcamp" width="80%" height="auto">
+<img src="/assets/img/posts/post1/img2.png" alt="GCDxN7 Bootcamp" width="100%" height="auto">
 <img src="/assets/img/posts/post1/img3.jpeg" alt="GCDxN7 Bootcamp" width="100%" height="auto">
 
 ---

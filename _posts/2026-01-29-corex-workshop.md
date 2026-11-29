@@ -24,8 +24,8 @@ The **3 hours** session included:
 
 ---
 
-<img src="/assets/img/posts/post3/img1.jpeg" alt="Workshop Poster" width="60%" height="auto">
-<img src="/assets/img/posts/post3/img2.jpeg" alt="Workshop" width="60%" height="auto">
+<img src="/assets/img/posts/post3/img1.jpeg" alt="Workshop Poster" width="100%" height="auto">
+<img src="/assets/img/posts/post3/img2.jpeg" alt="Workshop" width="100%" height="auto">
 
 ---
 

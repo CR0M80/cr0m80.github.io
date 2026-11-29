@@ -32,7 +32,7 @@ The most impressive part was:
 ## Event Moments
 
 <img src="/assets/img/posts/post2/img1.jpeg" alt="Odyssey Event" width="100%" height="auto">
-<img src="/assets/img/posts/post2/img3.jpeg" alt="Odyssey Event Invitation" width="40%" height="auto">
+<img src="/assets/img/posts/post2/img3.jpeg" alt="Odyssey Event Invitation" width="100%" height="auto">
 
 ---
 
